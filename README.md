@@ -320,8 +320,6 @@ Place the dataset inside:
 data/LC_loans_granting_model_dataset.csv
 ```
 
-The large dataset is excluded from the GitHub repository using `.gitignore`.
-
 ---
 
 ## Run the Project
