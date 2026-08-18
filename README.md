@@ -286,7 +286,6 @@ CodeAlpha_Credit_Scoring/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
 ```
 
 ---
