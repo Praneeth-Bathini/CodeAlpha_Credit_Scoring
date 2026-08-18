@@ -197,7 +197,7 @@ The models were evaluated on a separate test set containing 60,000 records.
 
 ### Best Model
 
-**Logistic Regression** was selected as the best model based on ROC-AUC.
+Logistic Regression was selected as the best model based on ROC-AUC, although Random Forest achieved slightly higher accuracy.
 
 Performance:
 
@@ -301,7 +301,7 @@ python -m venv .venv
 Activate the environment on Windows:
 
 ```bash
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 ```
 
 Install the required libraries:
