@@ -1,7 +1,5 @@
 # Credit Scoring Model using Machine Learning
 
-## CodeAlpha Machine Learning Internship - Task 1
-
 ## Project Overview
 
 This project develops a machine learning-based credit scoring system to predict whether a loan applicant is likely to default.
